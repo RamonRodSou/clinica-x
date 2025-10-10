@@ -1,4 +1,4 @@
-from models.pdf_model import PdfModel
+from ..models.pdf_model import PdfModel
 
 class PdfService:
     def extract_to_json(self, file_bytes: bytes) -> dict:

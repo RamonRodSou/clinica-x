@@ -1,7 +1,7 @@
 from typing import Dict, Any, Optional
 
-from utils.pdf_handler import PdfHandler
-from processing import extractors, rules
+from ..utils.pdf_handler import PdfHandler
+from ..processing import extractors, rules
 from config.mappings import EXTRACTION_SECTIONS, RATIOS_SECTION, INDICATORS_SECTIONS, OXIDATIVE_STRESS_SECTION
 
 class PdfModel:
